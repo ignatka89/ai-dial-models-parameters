@@ -6,7 +6,7 @@ from task.app.main import run
 
 run(
     deployment_name='gpt-4o',
-    # TODO:
+    max_tokens=10
     #  Use `max_tokens` parameter with value 10
 )
 

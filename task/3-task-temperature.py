@@ -8,7 +8,11 @@ from task.app.main import run
 run(
     deployment_name='gpt-4o',
     print_only_content=True,
-    # TODO:
-    #  Use `temperature` parameter with value in range from 0.0 to 1.0!
-    #  (Optional) Use `temperature` parameter with value 2.1 and check what happens
+    temperature=0.7,  # Temperature in range 0.0 to 1.0 (0.7 = balanced creativity)
+    # Try different values to see the difference:
+    # - temperature=0.0 (deterministic, less creative)
+    # - temperature=0.5 (moderate creativity)
+    # - temperature=1.0 (default, balanced)
+    # - temperature=2.0 (maximum creativity, very random)
+    # (Optional) Try temperature=2.1 to see what happens (may cause errors as it's outside the valid range)
 )

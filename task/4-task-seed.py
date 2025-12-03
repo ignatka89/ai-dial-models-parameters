@@ -10,7 +10,8 @@ from task.app.main import run
 
 run(
     deployment_name='gpt-4o',
-    # TODO:
+    seed = 42,
+    n=5
     #  1. Use `seed` parameter with value 42 (or whatever you want)
     #  2. Use `n` parameter with value 5
 )
